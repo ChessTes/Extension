@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/License-Proprietary-1a120e?style=flat-square" alt="Proprietary" />
+  <img src="https://img.shields.io/badge/Release-Official-1a120e?style=flat-square" alt="Official Release" />
   <img src="https://img.shields.io/badge/Platform-Desktop%20%7C%20Tablet%20%7C%20Mobile-8B4513?style=flat-square" alt="Cross Platform" />
   <img src="https://img.shields.io/badge/Browsers-Chrome%20%7C%20Edge%20%7C%20Brave%20%7C%20Kiwi%20%7C%20Lemur-333333?style=flat-square" alt="Supported Browsers" />
   <img src="https://img.shields.io/badge/Interface-Water%20Glass%20Overlay-ff9f43?style=flat-square" alt="Water Glass UI" />
@@ -26,9 +26,7 @@
 
 ## Official Release Notice
 
-> **ChessTes is proprietary, closed-source software.** This repository distributes **only the official compiled release archive**.
->
-> Always download exclusively from the official links listed at the bottom of this page. Modified copies, repacks, or unofficial mirrors can cause account risk, subscription suspension, broken updates, or unexpected behavior.
+> **Always download ChessTes exclusively from the official links listed at the bottom of this page.** Modified copies, repacks, or unofficial mirrors can cause account risk, subscription suspension, broken updates, or unexpected behavior.
 
 ---
 
@@ -138,13 +136,6 @@ For safety, active sessions refresh periodically. Simply sign in again with your
 ## FAQ
 
 <details>
-<summary><strong>Is ChessTes open source?</strong></summary>
-
-No. **ChessTes** is proprietary, closed-source software. Protected release builds are shared here strictly as the verified official download source.
-
-</details>
-
-<details>
 <summary><strong>Can I try ChessTes before upgrading?</strong></summary>
 
 Yes. Download the official release, create an account, and enjoy the ad-free board experience and free daily computer guidance right away.
@@ -220,5 +211,5 @@ From wide desktop monitors to compact mobile screens, ChessTes adapts cleanly, r
 
 <div align="center">
   <p><strong>Become a King.</strong></p>
-  <p><sub>&copy; ChessTes. All rights reserved. Proprietary software.</sub></p>
+  <p><sub>&copy; ChessTes. All rights reserved.</sub></p>
 </div>
