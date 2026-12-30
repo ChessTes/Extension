@@ -24,30 +24,6 @@
 
 ---
 
-## Stories From the Board
-
-### The Quiet Relief After a Long Day
-
-You finally sit down after hours of work, school, or family responsibilities. All you want is one peaceful game of chess — a small moment where your mind can breathe and feel sharp again. Instead, one rushed mistake wipes out twenty minutes of careful effort, and the game you opened to unwind leaves you feeling heavier than before. **ChessTes** was built for that exact moment: a calm, unobtrusive companion that gently clears the fog so you can leave the board feeling composed, proud, and rested.
-
-### Never Freezing Under the Clock Again
-
-Everyone knows the sting of watching twelve seconds disappear while your heart pounds and your eyes dart across every square. In a fraction of a second, a brilliant position collapses into panic, and you stare at the board knowing you saw a better idea just one beat too late. With natural, human-like pacing and clear visual guidance, ChessTes replaces that breathless hesitation with quiet certainty — letting you stay steady when the clock hits zero pressure.
-
-### When the Noise Finally Fades Away
-
-Chess is supposed to feel like stepping into a silent wooden room where nothing exists except the sixty-four squares in front of you. Yet modern screens crowd every edge with flashing banners, pop-up offers, and empty ad boxes after every match. ChessTes sweeps that clutter away — collapsing side ads, post-game ad panels, and disruptive promo pop-ups — so the only thing left is your game, your rhythm, and your peace of mind.
-
-### Sitting Down Alone Without Feeling Lost
-
-Beginning chess can feel lonely and intimidating. You love the beauty of the game, yet every match feels like walking through a dark room where your opponent somehow knows every doorway. ChessTes meets you right where you are — never rushing, never overwhelming, always offering gentle direction that makes complex ideas feel approachable from your very first week at the board.
-
-### Walking Away Proud of How You Played
-
-The best feeling in chess is not just seeing a victory banner — it is looking back at your game and realizing you stayed calm, trusted your choices, and never let tilt steal the evening from you. That quiet confidence is what keeps players returning to ChessTes night after night.
-
----
-
 ## Official Release Notice
 
 > **ChessTes is proprietary, closed-source software.** This repository distributes **only the official compiled release archive**.
@@ -202,6 +178,30 @@ When reaching out on Telegram, include:
 - [ ] Short description and screenshot or video of the issue
 
 > **Safety Reminder:** Never share your password with anyone. Official support will never ask for it.
+
+---
+
+## Why Players Love ChessTes
+
+### Calm Focus After a Busy Day
+
+ChessTes is designed to keep your chess sessions peaceful, focused, and genuinely enjoyable. Whether you are relaxing after work or unwinding late at night, clear move guidance removes unnecessary stress and helps every game feel composed and rewarding from start to finish.
+
+### Steady Confidence Under Time Pressure
+
+Fast games become far smoother when hesitation fades away. With natural, human-like pacing and clear visual arrows, ChessTes helps you stay calm and decisive even when the clock runs low, turning tense moments into smooth, controlled play.
+
+### A Cleaner, Distraction-Free Board
+
+Every distraction pulled off your screen gives more room to enjoy the game itself. ChessTes clears sidebar ads, collapses empty post-game ad boxes, and dismisses disruptive promo pop-ups automatically so your attention stays completely on the board.
+
+### Welcoming for Every Skill Level
+
+You do not need years of study to feel comfortable at the board. ChessTes makes strong, practical ideas easy to see and understand, helping newer players build confidence while supporting experienced players across long, consistent sessions.
+
+### Lasting Comfort on Every Device
+
+From wide desktop monitors to compact mobile screens, ChessTes adapts cleanly, remembers your session and overlay state automatically, and stays lightweight in the background so every match feels effortless wherever you choose to play.
 
 ---
 
